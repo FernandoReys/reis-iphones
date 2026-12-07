@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
+import { createPortal } from "react-dom";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "framer-motion";
 import { ChevronRight, Menu, MessageCircle, Search, X } from "lucide-react";
@@ -28,6 +29,10 @@ export function MobileMenu({ categories }: { categories: { name: string; slug: s
     };
   }, [open]);
 
+  // O header usa backdrop-filter, que prende elementos "fixed" dentro dele:
+  // por isso o menu é renderizado direto no <body>.
+  const mounted = useSyncExternalStore(() => () => {}, () => true, () => false);
+
   return (
     <>
       <button
@@ -48,6 +53,7 @@ export function MobileMenu({ categories }: { categories: { name: string; slug: s
         <Menu className="size-[22px]" strokeWidth={1.8} />
       </button>
 
+      {mounted && createPortal(
       <AnimatePresence>
         {open && (
           <motion.div
@@ -121,7 +127,9 @@ export function MobileMenu({ categories }: { categories: { name: string; slug: s
             )}
           </motion.div>
         )}
-      </AnimatePresence>
+      </AnimatePresence>,
+      document.body,
+      )}
     </>
   );
 }

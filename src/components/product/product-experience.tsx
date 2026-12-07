@@ -187,7 +187,7 @@ export function ProductExperience({ product }: { product: Product }) {
         </div>
 
         <div className="mt-8 rounded-3xl bg-white p-5 shadow-soft">
-          <div className="flex items-center justify-between gap-4">
+          <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1">
             <StockLabel stock={variant.stock} />
             <span className="text-xs text-muted">SKU {variant.sku}</span>
           </div>
