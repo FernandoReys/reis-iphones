@@ -1,0 +1,186 @@
+{
+  "_aviso": "Catálogo inicial de EXEMPLO. Preços, estoques e garantias são valores ilustrativos: revise tudo no painel administrativo antes de abrir a loja. Cores e capacidades seguem os modelos oficiais; não há especificações técnicas inventadas.",
+  "categories": [
+    { "slug": "linha-17", "name": "iPhone 17", "description": "Os modelos da linha 17, incluindo as versões Pro.", "sort_order": 1 },
+    { "slug": "iphone-air", "name": "iPhone Air", "description": "O iPhone Air em todas as cores e capacidades disponíveis.", "sort_order": 2 },
+    { "slug": "linha-16", "name": "iPhone 16", "description": "Modelos da linha 16, novos e seminovos.", "sort_order": 3 },
+    { "slug": "linha-15", "name": "iPhone 15", "description": "Modelos da linha 15, novos e seminovos.", "sort_order": 4 },
+    { "slug": "linha-13", "name": "iPhone 13", "description": "Seminovos revisados da linha 13.", "sort_order": 5 }
+  ],
+  "products": [
+    {
+      "slug": "iphone-17-pro-max",
+      "name": "iPhone 17 Pro Max",
+      "model": "iPhone 17 Pro Max",
+      "category": "linha-17",
+      "is_featured": true,
+      "is_new_release": true,
+      "is_on_sale": false,
+      "art": "pro",
+      "description": "iPhone 17 Pro Max novo, lacrado de fábrica, com nota fiscal emitida pela Reis iPhones. Você reserva pelo site, confere o aparelho com a nossa equipe e paga presencialmente.",
+      "colors": [
+        { "name": "Laranja-cósmico", "hex": "#E2703A" },
+        { "name": "Azul-profundo", "hex": "#2F3B55" },
+        { "name": "Prateado", "hex": "#D9DADC" }
+      ],
+      "offers": [
+        { "storage": 256, "condition": "new", "price": 1199900, "promo": null, "stock": 3, "warranty": 12 },
+        { "storage": 512, "condition": "new", "price": 1379900, "promo": null, "stock": 2, "warranty": 12 },
+        { "storage": 1024, "condition": "new", "price": 1559900, "promo": null, "stock": 1, "warranty": 12 }
+      ]
+    },
+    {
+      "slug": "iphone-17-pro",
+      "name": "iPhone 17 Pro",
+      "model": "iPhone 17 Pro",
+      "category": "linha-17",
+      "is_featured": true,
+      "is_new_release": true,
+      "is_on_sale": false,
+      "art": "pro",
+      "description": "iPhone 17 Pro novo e lacrado, com nota fiscal e garantia. Reserve online e finalize o pagamento na loja, com atendimento para configurar e transferir seus dados.",
+      "colors": [
+        { "name": "Laranja-cósmico", "hex": "#E2703A" },
+        { "name": "Azul-profundo", "hex": "#2F3B55" },
+        { "name": "Prateado", "hex": "#D9DADC" }
+      ],
+      "offers": [
+        { "storage": 256, "condition": "new", "price": 1049900, "promo": null, "stock": 4, "warranty": 12 },
+        { "storage": 512, "condition": "new", "price": 1229900, "promo": null, "stock": 2, "warranty": 12 },
+        { "storage": 1024, "condition": "new", "price": 1409900, "promo": null, "stock": 1, "warranty": 12 }
+      ]
+    },
+    {
+      "slug": "iphone-air",
+      "name": "iPhone Air",
+      "model": "iPhone Air",
+      "category": "iphone-air",
+      "is_featured": true,
+      "is_new_release": true,
+      "is_on_sale": true,
+      "art": "air",
+      "description": "iPhone Air novo e lacrado, com nota fiscal. Condição especial de lançamento para reservas feitas pelo site e pagas na loja.",
+      "colors": [
+        { "name": "Preto-espacial", "hex": "#2B2B2E" },
+        { "name": "Branco-nuvem", "hex": "#F1F0EC" },
+        { "name": "Dourado-claro", "hex": "#E9DCC2" },
+        { "name": "Azul-céu", "hex": "#C9DDEB" }
+      ],
+      "offers": [
+        { "storage": 256, "condition": "new", "price": 999900, "promo": 939900, "stock": 3, "warranty": 12 },
+        { "storage": 512, "condition": "new", "price": 1179900, "promo": 1109900, "stock": 2, "warranty": 12 }
+      ]
+    },
+    {
+      "slug": "iphone-17",
+      "name": "iPhone 17",
+      "model": "iPhone 17",
+      "category": "linha-17",
+      "is_featured": true,
+      "is_new_release": true,
+      "is_on_sale": false,
+      "art": "standard",
+      "description": "iPhone 17 novo e lacrado, com nota fiscal. Reserve a cor e a capacidade que você quer e retire na loja.",
+      "colors": [
+        { "name": "Preto", "hex": "#2A2A2C" },
+        { "name": "Branco", "hex": "#F4F4F2" },
+        { "name": "Azul-névoa", "hex": "#9FB4CC" },
+        { "name": "Lavanda", "hex": "#C8B9E0" },
+        { "name": "Sálvia", "hex": "#B7C2A6" }
+      ],
+      "offers": [
+        { "storage": 256, "condition": "new", "price": 799900, "promo": null, "stock": 5, "warranty": 12 },
+        { "storage": 512, "condition": "new", "price": 979900, "promo": null, "stock": 2, "warranty": 12 }
+      ]
+    },
+    {
+      "slug": "iphone-16-pro",
+      "name": "iPhone 16 Pro",
+      "model": "iPhone 16 Pro",
+      "category": "linha-16",
+      "is_featured": false,
+      "is_new_release": false,
+      "is_on_sale": true,
+      "art": "pro",
+      "description": "iPhone 16 Pro seminovo, revisado pela nossa equipe técnica antes da venda. O estado de conservação de cada unidade é informado na variação escolhida.",
+      "colors": [
+        { "name": "Titânio-preto", "hex": "#3C3C3D" },
+        { "name": "Titânio-branco", "hex": "#E7E6E1" },
+        { "name": "Titânio-natural", "hex": "#BFB7AA" },
+        { "name": "Titânio-deserto", "hex": "#BFA48F" }
+      ],
+      "offers": [
+        { "storage": 128, "condition": "used", "conservation": "excellent", "price": 649900, "promo": 619900, "stock": 1, "warranty": 3 },
+        { "storage": 256, "condition": "used", "conservation": "very_good", "price": 699900, "promo": 669900, "stock": 1, "warranty": 3 }
+      ]
+    },
+    {
+      "slug": "iphone-16",
+      "name": "iPhone 16",
+      "model": "iPhone 16",
+      "category": "linha-16",
+      "is_featured": true,
+      "is_new_release": false,
+      "is_on_sale": true,
+      "art": "standard",
+      "description": "iPhone 16 disponível novo (lacrado, com nota fiscal) e seminovo revisado. Escolha a condição e veja o preço e o estoque da unidade.",
+      "colors": [
+        { "name": "Preto", "hex": "#2E2E30" },
+        { "name": "Branco", "hex": "#F3F3F1" },
+        { "name": "Rosa", "hex": "#F2B8C6" },
+        { "name": "Verde-acinzentado", "hex": "#A9C2B6" },
+        { "name": "Ultramarino", "hex": "#5F73D9" }
+      ],
+      "offers": [
+        { "storage": 128, "condition": "new", "price": 599900, "promo": 559900, "stock": 4, "warranty": 12 },
+        { "storage": 256, "condition": "new", "price": 699900, "promo": null, "stock": 2, "warranty": 12 },
+        { "storage": 128, "condition": "used", "conservation": "excellent", "price": 449900, "promo": null, "stock": 1, "warranty": 3 }
+      ]
+    },
+    {
+      "slug": "iphone-15",
+      "name": "iPhone 15",
+      "model": "iPhone 15",
+      "category": "linha-15",
+      "is_featured": false,
+      "is_new_release": false,
+      "is_on_sale": true,
+      "art": "standard",
+      "description": "iPhone 15 novo e seminovo. Os seminovos passam por revisão na loja e têm o estado de conservação informado em cada variação.",
+      "colors": [
+        { "name": "Preto", "hex": "#35393B" },
+        { "name": "Azul", "hex": "#D4E1EC" },
+        { "name": "Verde", "hex": "#CAD4C5" },
+        { "name": "Amarelo", "hex": "#F1E6C0" },
+        { "name": "Rosa", "hex": "#E9D0D5" }
+      ],
+      "offers": [
+        { "storage": 128, "condition": "new", "price": 499900, "promo": 469900, "stock": 3, "warranty": 12 },
+        { "storage": 128, "condition": "used", "conservation": "very_good", "price": 359900, "promo": 339900, "stock": 1, "warranty": 3 },
+        { "storage": 256, "condition": "used", "conservation": "good", "price": 379900, "promo": null, "stock": 1, "warranty": 3 }
+      ]
+    },
+    {
+      "slug": "iphone-13",
+      "name": "iPhone 13",
+      "model": "iPhone 13",
+      "category": "linha-13",
+      "is_featured": false,
+      "is_new_release": false,
+      "is_on_sale": false,
+      "art": "standard",
+      "description": "iPhone 13 seminovo, revisado e testado na loja. Uma boa opção de entrada para quem quer um iPhone com garantia da loja.",
+      "colors": [
+        { "name": "Meia-noite", "hex": "#2A2F36" },
+        { "name": "Estelar", "hex": "#EFE9E1" },
+        { "name": "Azul", "hex": "#3E6382" },
+        { "name": "Rosa", "hex": "#F4D9D6" },
+        { "name": "Verde", "hex": "#5B6E5A" }
+      ],
+      "offers": [
+        { "storage": 128, "condition": "used", "conservation": "excellent", "price": 249900, "promo": null, "stock": 1, "warranty": 3 },
+        { "storage": 128, "condition": "used", "conservation": "good", "price": 219900, "promo": 199900, "stock": 1, "warranty": 3 }
+      ]
+    }
+  ]
+}
