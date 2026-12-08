@@ -22,6 +22,8 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   images: {
     formats: ["image/avif", "image/webp"],
+    // 90 é usado no banner do topo, que precisa de mais nitidez.
+    qualities: [75, 90],
     remotePatterns: supabaseUrl
       ? [
           {
