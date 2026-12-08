@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, CreditCard, MessageCircle, RefreshCw, ShieldCheck, Star, Store } from "lucide-react";
 import type { Category, Product, Review } from "@/types/catalog";
@@ -82,32 +83,37 @@ export function CategoriesSection({ categories, products }: { categories: Catego
 }
 
 export function PromoBanner() {
+  // Faixa de ponta a ponta: o fundo branco é o mesmo da foto, então texto e imagem viram uma peça só.
   return (
-    <section className="container-page mt-20 sm:mt-28">
-      <Reveal>
-        <div className="relative overflow-hidden rounded-[2rem] bg-ink px-6 py-12 text-white sm:px-12 sm:py-16">
-          <div aria-hidden className="absolute -right-20 -top-24 size-96 rounded-full bg-brand/40 blur-3xl" />
-          <div className="relative grid items-center gap-10 lg:grid-cols-2">
-            <div>
-              <p className="text-sm font-medium text-blue-300">Seminovos revisados</p>
-              <h2 className="mt-3 text-balance text-3xl font-semibold tracking-tight sm:text-5xl">
-                Mais iPhone pelo mesmo investimento.
-              </h2>
-              <p className="mt-4 max-w-md text-white/70">
-                Cada seminovo é revisado antes de entrar no catálogo, com estado de conservação informado por unidade e garantia da loja.
-              </p>
-              <ButtonLink href="/produtos?condicao=used" variant="outline" size="lg" className="mt-8 border-white/20 bg-white text-ink hover:bg-white/90">
-                Ver seminovos <ArrowRight className="size-4" />
-              </ButtonLink>
-            </div>
-            <div className="relative hidden h-72 items-end justify-center gap-4 lg:flex">
-              <div className="h-[82%] -rotate-6"><DeviceArt color="#BFB7AA" style="pro" title="" /></div>
-              <div className="h-full"><DeviceArt color="#2A2F36" style="standard" title="" /></div>
-              <div className="h-[82%] rotate-6"><DeviceArt color="#F2B8C6" style="standard" title="" /></div>
-            </div>
-          </div>
+    <section className="relative mt-20 overflow-hidden bg-white sm:mt-28">
+      <div className="mx-auto grid max-w-[1600px] items-center lg:min-h-[640px] lg:grid-cols-2">
+        <div className="relative order-2 px-6 pb-14 text-center sm:px-12 lg:order-1 lg:py-24 lg:pl-[max(3rem,calc((100vw-1280px)/2))] lg:pr-8 lg:text-left">
+          <Reveal>
+            <p className="text-sm font-medium text-brand">Seminovos revisados</p>
+            <h2 className="mt-3 text-balance text-4xl font-semibold leading-[1.05] tracking-[-0.03em] text-ink sm:text-5xl lg:text-6xl">
+              Mais iPhone pelo mesmo investimento
+            </h2>
+            <p className="mx-auto mt-5 max-w-md text-pretty text-lg text-muted lg:mx-0">
+              Cada seminovo é revisado antes de entrar no catálogo, com estado de conservação informado por unidade e garantia da loja.
+            </p>
+            <ButtonLink href="/produtos?condicao=used" size="lg" className="mt-8">
+              Ver seminovos <ArrowRight className="size-4" />
+            </ButtonLink>
+          </Reveal>
         </div>
-      </Reveal>
+        <div className="relative order-1 aspect-square w-full lg:order-2 lg:aspect-auto lg:h-full lg:min-h-[640px]">
+          <Image
+            src="/images/banner-seminovos.jpg"
+            alt="iPhones seminovos em várias cores"
+            fill
+            sizes="(min-width: 1024px) 50vw, 100vw"
+            className="object-contain object-center lg:object-left"
+          />
+          {/* Esfuma as bordas da foto no fundo branco */}
+          <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-1/4 bg-gradient-to-t from-white to-transparent" />
+          <div aria-hidden className="pointer-events-none absolute inset-y-0 left-0 hidden w-1/5 bg-gradient-to-r from-white to-transparent lg:block" />
+        </div>
+      </div>
     </section>
   );
 }

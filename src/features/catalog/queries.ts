@@ -1,6 +1,7 @@
 import "server-only";
 import { cache } from "react";
 import demoCatalog from "@/content/demo-catalog.json";
+import { localProductPhotos } from "@/content/product-photos";
 import { isSupabaseConfigured } from "@/lib/env";
 import { createPublicClient } from "@/lib/supabase/public";
 import type { Category, Product, ProductSpec, Review } from "@/types/catalog";
@@ -18,7 +19,9 @@ export function mapProduct(row: Row): Product {
   return {
     ...p,
     specs,
-    images: [...(p.images ?? [])].sort((a, b) => a.sort_order - b.sort_order),
+    images: p.images?.length
+      ? [...p.images].sort((a, b) => a.sort_order - b.sort_order)
+      : localProductPhotos(p.slug, p.name),
     variants: [...(p.variants ?? [])].sort(
       (a, b) => a.storage_gb - b.storage_gb || a.condition.localeCompare(b.condition) || a.color_name.localeCompare(b.color_name),
     ),

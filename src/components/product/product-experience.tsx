@@ -52,7 +52,8 @@ export function ProductExperience({ product }: { product: Product }) {
   const discount = discountPercent(variant);
 
   const colorImages = product.images.filter((i) => !i.color_name || i.color_name === variant.color_name);
-  const gallery = colorImages.length ? colorImages : product.images;
+  // Sem foto desta cor: mostra a ilustração na cor certa, nunca a foto de outra cor.
+  const gallery = colorImages;
   const current = gallery[Math.min(imageIndex, gallery.length - 1)];
 
   const change = (c: Partial<typeof sel>) => {
@@ -118,8 +119,12 @@ export function ProductExperience({ product }: { product: Product }) {
             ))}
           </div>
         )}
-        {!product.images.length && (
-          <p className="mt-3 text-center text-xs text-muted">Ilustração da cor selecionada. Fotos reais da unidade sob consulta no WhatsApp.</p>
+        {!gallery.length && (
+          <p className="mt-3 text-center text-xs text-muted">
+            {variant.stock > 0
+              ? "Ilustração da cor selecionada. Fotos reais da unidade sob consulta no WhatsApp."
+              : "Não temos esta cor no momento."}
+          </p>
         )}
       </div>
 

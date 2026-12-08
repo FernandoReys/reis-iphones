@@ -15,8 +15,8 @@ export default function OpengraphImage() {
           <div style={{ fontSize: 36, fontWeight: 700, color: "#111827" }}>Reis iPhones</div>
         </div>
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ fontSize: 76, fontWeight: 700, color: "#111827", letterSpacing: -2, lineHeight: 1.05 }}>Seu próximo iPhone,</div>
-          <div style={{ fontSize: 76, fontWeight: 700, color: "#64748B", letterSpacing: -2, lineHeight: 1.05 }}>com quem entende.</div>
+          <div style={{ fontSize: 76, fontWeight: 700, color: "#111827", letterSpacing: -2, lineHeight: 1.05 }}>Seu próximo iPhone</div>
+          <div style={{ fontSize: 76, fontWeight: 700, color: "#64748B", letterSpacing: -2, lineHeight: 1.05 }}>com quem entende</div>
           <div style={{ marginTop: 28, fontSize: 30, color: "#2563EB" }}>Novos e seminovos com garantia · Pague na retirada</div>
         </div>
       </div>

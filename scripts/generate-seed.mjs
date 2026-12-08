@@ -53,7 +53,8 @@ const products = source.products.map((p, index) => {
         battery_health: null,
         price_cents: offer.price,
         promo_price_cents: offer.promo ?? null,
-        stock: offer.stock,
+        // Cores marcadas com "available": false (sem foto real ainda) entram sem estoque.
+        stock: color.available === false ? 0 : offer.stock,
         warranty_months: offer.warranty,
         is_active: true,
       });

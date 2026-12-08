@@ -20,8 +20,8 @@
       "description": "iPhone 17 Pro Max novo, lacrado de fábrica, com nota fiscal emitida pela Reis iPhones. Você reserva pelo site, confere o aparelho com a nossa equipe e paga presencialmente.",
       "colors": [
         { "name": "Laranja-cósmico", "hex": "#E2703A" },
-        { "name": "Azul-profundo", "hex": "#2F3B55" },
-        { "name": "Prateado", "hex": "#D9DADC" }
+        { "name": "Azul-profundo", "available": false, "hex": "#2F3B55" },
+        { "name": "Prateado", "available": false, "hex": "#D9DADC" }
       ],
       "offers": [
         { "storage": 256, "condition": "new", "price": 1199900, "promo": null, "stock": 3, "warranty": 12 },
@@ -41,8 +41,8 @@
       "description": "iPhone 17 Pro novo e lacrado, com nota fiscal e garantia. Reserve online e finalize o pagamento na loja, com atendimento para configurar e transferir seus dados.",
       "colors": [
         { "name": "Laranja-cósmico", "hex": "#E2703A" },
-        { "name": "Azul-profundo", "hex": "#2F3B55" },
-        { "name": "Prateado", "hex": "#D9DADC" }
+        { "name": "Azul-profundo", "available": false, "hex": "#2F3B55" },
+        { "name": "Prateado", "available": false, "hex": "#D9DADC" }
       ],
       "offers": [
         { "storage": 256, "condition": "new", "price": 1049900, "promo": null, "stock": 4, "warranty": 12 },
@@ -63,8 +63,8 @@
       "colors": [
         { "name": "Preto-espacial", "hex": "#2B2B2E" },
         { "name": "Branco-nuvem", "hex": "#F1F0EC" },
-        { "name": "Dourado-claro", "hex": "#E9DCC2" },
-        { "name": "Azul-céu", "hex": "#C9DDEB" }
+        { "name": "Dourado-claro", "available": false, "hex": "#E9DCC2" },
+        { "name": "Azul-céu", "available": false, "hex": "#C9DDEB" }
       ],
       "offers": [
         { "storage": 256, "condition": "new", "price": 999900, "promo": 939900, "stock": 3, "warranty": 12 },
@@ -82,11 +82,11 @@
       "art": "standard",
       "description": "iPhone 17 novo e lacrado, com nota fiscal. Reserve a cor e a capacidade que você quer e retire na loja.",
       "colors": [
-        { "name": "Preto", "hex": "#2A2A2C" },
-        { "name": "Branco", "hex": "#F4F4F2" },
-        { "name": "Azul-névoa", "hex": "#9FB4CC" },
-        { "name": "Lavanda", "hex": "#C8B9E0" },
-        { "name": "Sálvia", "hex": "#B7C2A6" }
+        { "name": "Preto", "available": false, "hex": "#2A2A2C" },
+        { "name": "Branco", "available": false, "hex": "#F4F4F2" },
+        { "name": "Azul-névoa", "available": false, "hex": "#9FB4CC" },
+        { "name": "Lavanda", "available": false, "hex": "#C8B9E0" },
+        { "name": "Sálvia", "available": false, "hex": "#B7C2A6" }
       ],
       "offers": [
         { "storage": 256, "condition": "new", "price": 799900, "promo": null, "stock": 5, "warranty": 12 },
