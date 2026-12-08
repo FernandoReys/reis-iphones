@@ -7,7 +7,6 @@ import { ProductGrid } from "@/components/product/product-card";
 import { DeviceArt } from "@/components/product/device-art";
 import { Reveal } from "@/components/ui/reveal";
 import { ButtonLink } from "@/components/ui/button";
-import { NewsletterForm } from "./newsletter-form";
 import { cheapestVariant } from "@/features/catalog/pricing";
 import { formatDate } from "@/utils/format";
 
@@ -90,7 +89,7 @@ export function PromoBanner() {
         <div className="relative order-2 px-6 pb-14 text-center sm:px-12 lg:order-1 lg:py-24 lg:pl-[max(3rem,calc((100vw-1280px)/2))] lg:pr-8 lg:text-left">
           <Reveal>
             <p className="text-sm font-medium text-brand">Seminovos revisados</p>
-            <h2 className="mt-3 text-balance text-4xl font-semibold leading-[1.05] tracking-[-0.03em] text-ink sm:text-5xl lg:text-6xl">
+            <h2 className="mt-3 text-balance text-4xl font-semibold leading-[1.05] tracking-[-0.022em] text-ink sm:text-5xl lg:text-6xl">
               Mais iPhone pelo mesmo investimento
             </h2>
             <p className="mx-auto mt-5 max-w-md text-pretty text-lg text-muted lg:mx-0">
@@ -188,22 +187,6 @@ export function ReviewsSection({ reviews }: { reviews: Review[] }) {
           <p className="mt-1 text-sm text-muted">Comprou com a gente? Avalie seu iPhone na página do produto depois da compra confirmada.</p>
         </div>
       )}
-    </section>
-  );
-}
-
-export function NewsletterSection() {
-  return (
-    <section className="container-page mt-20 sm:mt-28">
-      <Reveal>
-        <div className="flex flex-col items-start gap-6 rounded-[2rem] bg-gradient-to-br from-ink to-[#1e293b] p-8 text-white sm:p-12 lg:flex-row lg:items-center lg:justify-between">
-          <div>
-            <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">Ofertas antes de todo mundo</h2>
-            <p className="mt-2 max-w-md text-white/70">Receba por e-mail quando chegarem lançamentos e seminovos com preço especial. Sem spam.</p>
-          </div>
-          <NewsletterForm />
-        </div>
-      </Reveal>
     </section>
   );
 }

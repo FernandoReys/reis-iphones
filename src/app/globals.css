@@ -14,7 +14,7 @@
   --color-danger: #dc2626;
   --color-warning: #d97706;
 
-  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
 
   --shadow-soft: 0 1px 2px rgb(15 23 42 / 0.04), 0 8px 24px -12px rgb(15 23 42 / 0.12);
@@ -30,7 +30,7 @@
   }
   body {
     @apply bg-ice text-ink antialiased;
-    font-feature-settings: "ss01", "cv11";
+    font-optical-sizing: auto;
   }
   ::selection {
     @apply bg-brand text-white;

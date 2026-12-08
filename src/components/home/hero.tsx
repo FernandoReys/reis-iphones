@@ -28,7 +28,7 @@ export function Hero({ headline }: { headline: { name: string; slug: string } | 
               <ArrowRight className="size-3.5 transition group-hover:translate-x-0.5" />
             </Link>
           )}
-          <h1 className="mt-6 text-balance text-[2.6rem] font-semibold leading-[1.04] tracking-[-0.035em] sm:text-6xl lg:text-[4.25rem]">
+          <h1 className="mt-6 text-balance text-[2.6rem] font-semibold leading-[1.04] tracking-[-0.025em] sm:text-6xl lg:text-[4.25rem]">
             Seu próximo iPhone
             <span className="block text-white/55">com quem entende</span>
           </h1>

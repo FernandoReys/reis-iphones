@@ -5,7 +5,6 @@ import { Hero } from "@/components/home/hero";
 import {
   BenefitsSection,
   CategoriesSection,
-  NewsletterSection,
   ProductSection,
   PromoBanner,
   ReviewsSection,
@@ -52,7 +51,6 @@ export default async function HomePage() {
       <CategoriesSection categories={categories} products={products} />
       <BenefitsSection />
       <ReviewsSection reviews={reviews} />
-      <NewsletterSection />
     </>
   );
 }

@@ -14,6 +14,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...categories.map((c) => ({ url: `${base}/produtos?categoria=${c.slug}`, changeFrequency: "weekly" as const, priority: 0.7 })),
     ...products.map((p) => ({ url: `${base}/produtos/${p.slug}`, changeFrequency: "daily" as const, priority: 0.8 })),
     ...institutionalPages.map((p) => ({ url: `${base}/${p.slug}`, changeFrequency: "monthly" as const, priority: 0.3 })),
+    { url: `${base}/garantia`, changeFrequency: "monthly", priority: 0.4 },
     { url: `${base}/contato`, changeFrequency: "monthly", priority: 0.4 },
   ];
 }

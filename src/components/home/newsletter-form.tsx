@@ -25,7 +25,7 @@ export function NewsletterForm() {
           required
           autoComplete="email"
           placeholder="seu@email.com"
-          className="h-12 flex-1 rounded-full border border-white/15 bg-white/10 px-5 text-sm text-white placeholder:text-white/50 focus:border-white/40 focus:outline-none"
+          className="h-12 flex-1 rounded-full border border-white/15 bg-white/10 px-5 text-sm text-white placeholder:text-white/45 focus:border-white/40 focus:outline-none"
         />
         <Button type="submit" loading={pending} size="md" className="h-12">
           Quero receber

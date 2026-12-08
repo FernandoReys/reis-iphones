@@ -1,8 +1,16 @@
 import type { Metadata, Viewport } from "next";
-import { GeistSans } from "geist/font/sans";
+import { Inter } from "next/font/google";
 import { GeistMono } from "geist/font/mono";
 import { storeConfig } from "@/config/store";
 import "./globals.css";
+
+// Inter com tamanho óptico: mais compacta nos títulos grandes e mais legível nos textos pequenos.
+const inter = Inter({
+  subsets: ["latin"],
+  axes: ["opsz"],
+  display: "swap",
+  variable: "--font-inter",
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(storeConfig.url),
@@ -33,7 +41,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="pt-BR" className={`${GeistSans.variable} ${GeistMono.variable}`}>
+    <html lang="pt-BR" className={`${inter.variable} ${GeistMono.variable}`}>
       <body className="min-h-dvh font-sans">{children}</body>
     </html>
   );

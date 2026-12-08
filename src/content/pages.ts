@@ -55,31 +55,6 @@ export const institutionalPages: InstitutionalPage[] = [
     ],
   },
   {
-    slug: "garantia",
-    title: "Garantia",
-    description: "Prazos de garantia para iPhones novos e seminovos vendidos pela Reis iPhones.",
-    sections: [
-      {
-        paragraphs: [
-          "O prazo de garantia de cada aparelho aparece na página do produto, na variação escolhida, e também no seu pedido.",
-        ],
-      },
-      {
-        heading: "iPhones novos",
-        paragraphs: [
-          "Aparelhos novos são vendidos lacrados, com nota fiscal, e contam com a garantia informada na página do produto.",
-        ],
-      },
-      {
-        heading: "iPhones seminovos",
-        paragraphs: [
-          "Seminovos têm garantia da loja pelo prazo informado na página do produto, nunca inferior aos 90 dias da garantia legal para produtos duráveis prevista no Código de Defesa do Consumidor (art. 26).",
-          "A garantia cobre defeitos de funcionamento. Não cobre danos causados por queda, líquidos, mau uso ou reparos feitos por terceiros.",
-        ],
-      },
-    ],
-  },
-  {
     slug: "trocas-e-devolucoes",
     title: "Trocas e devoluções",
     description: "Como funcionam trocas, devoluções e cancelamentos de reservas.",
